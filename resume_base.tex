@@ -1,0 +1,137 @@
+\documentclass[10pt]{resume2}
+
+% ---------- Common packages ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[left=0.4in,top=0.4in,right=0.4in,bottom=0.4in]{geometry}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{textcomp}
+\usepackage{enumitem}
+\setlist[itemize]{leftmargin=*, itemsep=0.15em, topsep=0.15em}
+\setlength{\parskip}{3pt}
+
+% ---------- Header ----------
+\name{\Large\bfseries Matthew Yankovsky}
+\address{\small (973) 901-0190 \,|\, Fair Lawn, NJ}
+\address{\small\href{mailto:mattj2606@gmail.com}{mattj2606@gmail.com} \,|\,%
+         \href{https://linkedin.com/in/myankovsky}{linkedin.com/in/myankovsky} \,|\,%
+         \href{https://github.com/mattj2606}{github.com/mattj2606} \,|\,%
+         \href{https://mattyank.dev}{mattyank.dev}}
+
+\begin{document}
+
+% ---------- Professional Summary ----------
+\begin{rSection}{Professional Summary}
+%% SUMMARY START %%
+Data analyst who automates manual workflows into self-service reports, dashboards, and data pipelines. Hands-on with SQL,
+Python, Power BI, and low-code tools (n8n, Power Automate) to deliver real-time insights across marketing, finance, and
+EdTech. Recent B.S.\ graduate seeking Data Analyst or Analytics Engineer roles.
+%% SUMMARY END %%
+\end{rSection}
+
+% ---------- Education ----------
+\begin{rSection}{Education}
+%% EDUCATION START %%
+\textbf{Rutgers University}, New Brunswick, NJ \hfill May 2025\\
+B.S.\ Data Science, Concentration in Economics; GPA 3.39\\
+Relevant coursework: Advanced Econometrics, Data Structures, Time-Series Forecasting, SQL for Analytics
+
+\textbf{Bergen Community College}, Paramus, NJ \hfill May 2023\\
+A.S.\ Business Administration; GPA 3.83\\
+Relevant coursework: Business Foundations, Managerial Accounting, Marketing, Applied IT
+%% EDUCATION END %%
+\end{rSection}
+
+% ---------- Professional Experience ----------
+\begin{rSection}{Professional Experience}
+
+\textbf{Music Data Analyst – Third Bridge Creative} \hfill Jun 2025–Present
+%% EXP-THIRD-BRIDGE START %%
+\begin{itemize}
+  \item Built a Gemini-powered Chrome extension that auto-tagged 100{,}000 tracks and removed daily manual tagging.
+  \item Attend weekly Jira stand-ups and close 25\,+ data-quality issues, raising data accuracy above 99\%.
+  \item Write user stories and acceptance criteria (AC), keep data-flow docs current, and release every dashboard on time.
+  \item Build BigQuery-to-Power BI reports with quality-assurance rules that flag metadata errors for A\&R and growth teams.
+\end{itemize}
+%% EXP-THIRD-BRIDGE END %%
+
+\textbf{Co-Founder \& Lead Developer – Curie (AI EdTech)} \hfill Apr 2025–Present
+%% EXP-CURIE START %%
+\begin{itemize}
+  \item Launched Curie, an AI learning platform with personalised lesson feeds and adaptive practice.
+  \item Scope 40\,+ Jira tasks and lead a five-person team to ship an MVP alpha in six weeks.
+  \item Implement a FastAPI + Claude RAG engine on Fly.io/K3s that returns short lessons in under 100 ms median latency.
+\end{itemize}
+%% EXP-CURIE END %%
+
+\textbf{Financial Data Extraction Contractor – AfterQuery Experts} \hfill Apr 2025–Jun 2025
+%% EXP-AFTERQUERY START %%
+\begin{itemize}
+  \item Extracted tables, charts, and key ratios from 2{,}500 SEC filings into clean JSON with custom Python scripts.
+  \item Produced ML-ready datasets that trained a financial language model on fundamentals and valuation metrics.
+\end{itemize}
+%% EXP-AFTERQUERY END %%
+
+\textbf{Junior Data Scientist – Cultivate, Omdena Kutch} \hfill Jun 2024–Aug 2024
+%% EXP-OMDENA START %%
+\begin{itemize}
+  \item Created Power BI dashboards (DAX) for live flood-risk scores and AWS capacity planning.
+  \item Built geospatial APIs and heat maps that let field teams run multiple risk scenarios in minutes.
+\end{itemize}
+%% EXP-OMDENA END %%
+
+\end{rSection}
+
+% ---------- Selected Projects ----------
+\begin{rSection}{Selected Projects}
+
+\textbf{Loan Management Tool (React, Next.js)}\\
+%% PROJ-LOAN START %%
+\begin{itemize}
+  \item Built a web app that generated loan amortisation schedules and payoff plans, cutting prep time by 30\%.
+\end{itemize}
+%% PROJ-LOAN END %%
+
+\textbf{R.A.T.\ – Research Assistant Tool (Python, LangChain)}\\
+%% PROJ-RAT START %%
+\begin{itemize}
+  \item Indexed 1{,}000\,+ PDFs via OCR and embeddings; semantic search now saves researchers six hours per week.
+\end{itemize}
+%% PROJ-RAT END %%
+
+\textbf{Market Shock Analysis (pandas, statsmodels)}\\
+%% PROJ-MARKET START %%
+\begin{itemize}
+  \item Ran an event study on market reaction to a June 2025 geopolitical event, validating findings with placebo tests.
+\end{itemize}
+%% PROJ-MARKET END %%
+
+\textbf{Marketing Impact Analysis (EconML, scikit-learn)}\\
+%% PROJ-MKT-IMPACT START %%
+\begin{itemize}
+  \item Measured ad uplift with A/B tests and difference-in-differences; causal forests showed a 12\% incremental ROAS.
+\end{itemize}
+%% PROJ-MKT-IMPACT END %%
+
+\textbf{AI Newsletter Automation (n8n, RSS.app, S3, Slack)}\\
+%% PROJ-NEWSLETTER START %%
+\begin{itemize}
+  \item Aggregated 100\,+ AI stories daily, drafted a themed newsletter, and distributed it via Teams and email with n8n.
+\end{itemize}
+%% PROJ-NEWSLETTER END %%
+
+\end{rSection}
+
+% ---------- Skills ----------
+\begin{rSection}{Skills}
+%% SKILLS START %%
+\textbf{Languages:} Python (pandas, NumPy, statsmodels, scikit-learn), SQL, JavaScript/TypeScript, Git \\
+\textbf{Tools \& Cloud:} dbt, ETL/ELT pipelines, BigQuery, Snowflake, PostgreSQL, AWS (EC2 \& S3), Google Cloud Platform, Docker, Kubernetes \\
+\textbf{BI \& Visualisation:} Microsoft Power BI (DAX, Power Query), Tableau, Looker, Excel (PivotTables, VBA) \\
+\textbf{Automation:} n8n, Power Automate, CI/CD pipelines, Agile Scrum, Jira, KPI reporting \\
+\textbf{Methods:} A/B testing, difference-in-differences, causal inference, time-series forecasting
+%% SKILLS END %%
+\end{rSection}
+
+\end{document}
